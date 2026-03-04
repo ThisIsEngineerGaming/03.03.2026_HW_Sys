@@ -1,0 +1,45 @@
+21:13:40 | Punctuation count: 0
+21:13:40 | Number count: 0
+21:13:40 | Word count: 2
+21:13:40 | Most frequent word: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa (1 times)
+21:13:40 | Average word length: 37,50
+21:13:43 | Word count: 0
+21:13:43 | Number count: 0
+21:13:43 | Punctuation count: 0
+21:13:43 | Most frequent word: -
+21:13:43 | Average word length: 0
+21:13:47 | Word count: 2
+21:13:47 | Number count: 0
+21:13:47 | Punctuation count: 0
+21:13:47 | Most frequent word: asdsaf (1 times)
+21:13:47 | Average word length: 11,00
+21:13:48 | Number count: 1
+21:13:48 | Word count: 1
+21:13:48 | Average word length: 0
+21:13:48 | Punctuation count: 0
+21:13:48 | Most frequent word: 121312312314 (1 times)
+21:13:49 | Punctuation count: 0
+21:13:49 | Word count: 1
+21:13:49 | Number count: 1
+21:13:49 | Most frequent word: -
+21:13:49 | Average word length: 0
+21:13:49 | Number count: 1
+21:13:49 | Word count: 1
+21:13:49 | Punctuation count: 0
+21:13:49 | Most frequent word: -
+21:13:49 | Average word length: 0
+21:13:50 | Number count: 1
+21:13:50 | Word count: 1
+21:13:50 | Punctuation count: 0
+21:13:50 | Most frequent word: -
+21:13:50 | Average word length: 0
+21:13:52 | Word count: 1
+21:13:52 | Number count: 0
+21:13:52 | Punctuation count: 0
+21:13:52 | Most frequent word: 1223vbasd (1 times)
+21:13:52 | Average word length: 0
+21:13:55 | Word count: 1
+21:13:55 | Punctuation count: 0
+21:13:55 | Number count: 0
+21:13:55 | Most frequent word: sdaf234234sdfsn (1 times)
+21:13:55 | Average word length: 0
